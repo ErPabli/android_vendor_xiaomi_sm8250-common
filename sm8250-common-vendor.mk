@@ -688,3 +688,21 @@ PRODUCT_PACKAGES += \
     slim_daemon
 
 endif
+
+# CLO-UMI: Xiaomi displayfeature (MIUI color modes)
+PRODUCT_COPY_FILES += \
+    vendor/xiaomi/sm8250-common/proprietary/vendor/etc/init/vendor.xiaomi.hardware.displayfeature@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.xiaomi.hardware.displayfeature@1.0-service.rc \
+    vendor/xiaomi/sm8250-common/proprietary/vendor/etc/tunings.txt:$(TARGET_COPY_OUT_VENDOR)/etc/tunings.txt
+
+PRODUCT_PACKAGES += \
+    displayfeature \
+    displayfeature.default \
+    libclient2slpi.notifier \
+    libdisplayfeature \
+    libdisplayfeatureservice \
+    libtinyxml \
+    vendor.xiaomi.hardware.citsensorservice@1.0-vendorblob \
+    vendor.xiaomi.hardware.citsensorservice@1.1-vendorblob \
+    vendor.xiaomi.hardware.displayfeature@1.0-impl \
+    vendor.xiaomi.hardware.displayfeature@1.0-service \
+    vendor.xiaomi.hardware.displayfeature@1.0.vendor
